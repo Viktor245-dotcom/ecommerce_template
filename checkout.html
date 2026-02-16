@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Checkout</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Checkout Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Checkout</h2>
+
+    <form>
+      <!-- Billing Information -->
+      <div class="card p-3 mb-4">
+        <h5 class="fw-bold">Billing Information</h5>
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="John Doe">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="john@example.com">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Address</label>
+          <input type="text" class="form-control" placeholder="123 Main Street">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">City</label>
+          <input type="text" class="form-control" placeholder="Lagos">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Country</label>
+          <input type="text" class="form-control" placeholder="Nigeria">
+        </div>
+      </div>
+
+      <!-- Payment Information -->
+      <div class="card p-3 mb-4">
+        <h5 class="fw-bold">Payment Information</h5>
+        <div class="mb-3">
+          <label class="form-label">Card Number</label>
+          <input type="text" class="form-control" placeholder="1234 5678 9012 3456">
+        </div>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Expiry Date</label>
+            <input type="text" class="form-control" placeholder="MM/YY">
+          </div>
+          <div class="col-md-6 mb-3">
+            <label class="form-label">CVV</label>
+            <input type="text" class="form-control" placeholder="123">
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="card p-3 mb-4">
+        <h5 class="fw-bold">Order Summary</h5>
+        <p>Subtotal: <strong>$999</strong></p>
+        <p>Shipping: <strong>$20</strong></p>
+        <p>Total: <strong>$1019</strong></p>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Place Order</button>
+    </form>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Testimonials</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Testimonials Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">What Our Customers Say</h2>
+    <p class="mb-4">We’re proud to share feedback from our happy customers. Their experiences inspire us to keep innovating and delivering the best gadgets.</p>
+
+    <div class="row g-4">
+      <!-- Testimonial 1 -->
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <div class="d-flex align-items-center mb-3">
+            <i class="bi bi-person-circle fs-2 me-2"></i>
+            <h5 class="fw-bold mb-0">Sarah Johnson</h5>
+          </div>
+          <p>"The Smartphone X is absolutely amazing! The performance and design exceeded my expectations. I’ll definitely shop here again."</p>
+          <span class="text-warning">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <div class="d-flex align-items-center mb-3">
+            <i class="bi bi-person-circle fs-2 me-2"></i>
+            <h5 class="fw-bold mb-0">David Okoro</h5>
+          </div>
+          <p>"I bought the Wireless Earbuds Pro and they’re fantastic. Noise cancellation works perfectly, and the sound quality is top-notch."</p>
+          <span class="text-warning">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <div class="d-flex align-items-center mb-3">
+            <i class="bi bi-person-circle fs-2 me-2"></i>
+            <h5 class="fw-bold mb-0">Emily Chen</h5>
+          </div>
+          <p>"Customer support was excellent. They helped me set up my Smartwatch Z quickly. I appreciate the friendly service."</p>
+          <span class="text-warning">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="text-center mt-5">
+      <h4 class="fw-bold">Want to share your experience?</h4>
+      <p>We’d love to hear from you! Submit your review on the <a href="product.html">Product Page</a>.</p>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

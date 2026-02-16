@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Homepage</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Page Content -->
+  <section class="container py-5">
+    <h1 class="fw-bold">Welcome to Nexus Gadgets</h1>
+    <p>Explore the latest gadgets and innovations.</p>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

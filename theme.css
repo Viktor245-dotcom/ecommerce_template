@@ -1,0 +1,16 @@
+
+    :root {
+      --brand-light: #f8f9fa;
+      --brand-dark: #212529;
+      --text-color: #212529;
+    }
+    body.dark-mode {
+      --brand-light: #121212;
+      --brand-dark: #f8f9fa;
+      --text-color: #f8f9fa;
+    }
+    body {
+      background-color: var(--brand-light);
+      color: var(--text-color);
+      transition: background-color 0.4s ease, color 0.4s ease;
+    }

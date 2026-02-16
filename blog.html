@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Blog & News</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Blog Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Latest News & Updates</h2>
+    <p class="mb-4">Stay updated with the latest product launches, tech tips, and company news from Nexus Gadgets.</p>
+
+    <!-- Blog Post Example -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h4 class="card-title fw-bold">Introducing Smartphone X</h4>
+        <p class="text-muted">Published on Feb 10, 2026</p>
+        <p>
+          We’re excited to announce the launch of Smartphone X, our latest flagship device with cutting-edge features, 
+          sleek design, and unmatched performance. Available now in our <a href="listing.html">Shop</a>.
+        </p>
+        <a href="#" class="btn btn-primary btn-sm">Read More</a>
+      </div>
+    </div>
+
+    <!-- Another Blog Post -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h4 class="card-title fw-bold">Top 5 Gadgets for 2026</h4>
+        <p class="text-muted">Published on Feb 5, 2026</p>
+        <p>
+          From smartwatches to wireless earbuds, here are the top 5 gadgets you need in 2026 to stay connected and productive.
+        </p>
+        <a href="#" class="btn btn-primary btn-sm">Read More</a>
+      </div>
+    </div>
+
+    <!-- Another Blog Post -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h4 class="card-title fw-bold">Tech Tips: Extending Battery Life</h4>
+        <p class="text-muted">Published on Jan 28, 2026</p>
+        <p>
+          Learn how to maximize the battery life of your devices with these simple yet effective tips.
+        </p>
+        <a href="#" class="btn btn-primary btn-sm">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

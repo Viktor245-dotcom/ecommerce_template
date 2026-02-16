@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Product Detail</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Product Detail Section -->
+  <section class="container py-5">
+    <div class="row g-4">
+      <!-- Product Images -->
+      <div class="col-md-6">
+        <div class="card">
+          <img src="images/product1.jpg" class="card-img-top" alt="Smartphone X">
+        </div>
+        <div class="d-flex mt-3 gap-2">
+          <img src="images/product1a.jpg" class="img-thumbnail" alt="Smartphone X Side">
+          <img src="images/product1b.jpg" class="img-thumbnail" alt="Smartphone X Back">
+          <img src="images/product1c.jpg" class="img-thumbnail" alt="Smartphone X Accessories">
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div class="col-md-6">
+        <h2 class="fw-bold">Smartphone X</h2>
+        <p class="text-muted">Category: Smartphones</p>
+        <h4 class="text-primary mb-3">$799</h4>
+        <p>
+          Smartphone X is our flagship device featuring a sleek design, powerful processor, 
+          and advanced camera system. Perfect for productivity, entertainment, and staying connected.
+        </p>
+
+        <!-- Purchase Options -->
+        <div class="d-flex gap-3 mb-3">
+          <button class="btn btn-primary"><i class="bi bi-cart"></i> Add to Cart</button>
+          <button class="btn btn-outline-danger"><i class="bi bi-heart"></i> Add to Wishlist</button>
+        </div>
+
+        <!-- Key Features -->
+        <ul class="list-group mb-3">
+          <li class="list-group-item"><i class="bi bi-cpu"></i> Octa-core Processor</li>
+          <li class="list-group-item"><i class="bi bi-camera"></i> 108MP Triple Camera</li>
+          <li class="list-group-item"><i class="bi bi-battery-charging"></i> Fast Charging 5000mAh Battery</li>
+          <li class="list-group-item"><i class="bi bi-display"></i> 6.7" AMOLED Display</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Reviews Section -->
+    <div class="mt-5">
+      <h4 class="fw-bold mb-3">Customer Reviews</h4>
+      <div class="card mb-3 p-3">
+        <strong>Sarah J.</strong>
+        <p>"Amazing phone! The camera quality is outstanding and battery lasts all day."</p>
+        <span class="text-warning">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </span>
+      </div>
+      <div class="card mb-3 p-3">
+        <strong>David O.</strong>
+        <p>"Super fast performance. Definitely worth the price."</p>
+        <span class="text-warning">
+          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

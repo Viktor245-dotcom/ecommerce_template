@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Live Chat Support</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+  <style>
+    .chat-box {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      height: 400px;
+      overflow-y: auto;
+      padding: 15px;
+      background-color: var(--card-bg);
+    }
+    .chat-message {
+      margin-bottom: 15px;
+    }
+    .chat-message.user {
+      text-align: right;
+    }
+    .chat-message.agent {
+      text-align: left;
+    }
+    .chat-input {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Live Chat Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Live Chat Support</h2>
+    <p class="mb-4">Need help? Start a conversation with our support team below.</p>
+
+    <div class="chat-box" id="chatBox">
+      <div class="chat-message agent">
+        <strong>Support Agent:</strong> Hello! How can I assist you today?
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="chatInput" class="form-control" placeholder="Type your message...">
+      <button class="btn btn-primary" onclick="sendMessage()"><i class="bi bi-send"></i> Send</button>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Chat Script -->
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("chatInput");
+      const message = input.value.trim();
+      if (message === "") return;
+
+      const chatBox = document.getElementById("chatBox");
+
+      // User message
+      const userMsg = document.createElement("div");
+      userMsg.classList.add("chat-message", "user");
+      userMsg.innerHTML = `<strong>You:</strong> ${message}`;
+      chatBox.appendChild(userMsg);
+
+      // Simulated agent reply
+      setTimeout(() => {
+        const agentMsg = document.createElement("div");
+        agentMsg.classList.add("chat-message", "agent");
+        agentMsg.innerHTML = `<strong>Support Agent:</strong> Thanks for your message. We'll get back to you shortly.`;
+        chatBox.appendChild(agentMsg);
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }, 1000);
+
+      input.value = "";
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+  </script>
+</body>
+</html>

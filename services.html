@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Services</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Services Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Our Services</h2>
+    <p class="mb-4">At Nexus Gadgets, we go beyond selling products. We provide services that ensure your gadgets remain reliable, protected, and supported.</p>
+
+    <div class="row g-4">
+      <!-- Warranty -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-shield-check"></i> Warranty Protection</h5>
+          <p>
+            All Nexus gadgets come with a standard 1-year warranty. Extended warranty plans are available for added peace of mind.
+          </p>
+        </div>
+      </div>
+
+      <!-- Repairs -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-tools"></i> Repairs & Maintenance</h5>
+          <p>
+            Our certified technicians provide fast and reliable repair services for smartphones, smartwatches, earbuds, and more.
+          </p>
+        </div>
+      </div>
+
+      <!-- Premium Support -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-headset"></i> Premium Support</h5>
+          <p>
+            Get 24/7 priority support with our premium service plan. Our team is always ready to assist you with troubleshooting and guidance.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Services -->
+    <div class="row g-4 mt-4">
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-arrow-repeat"></i> Trade-In Program</h5>
+          <p>
+            Upgrade to the latest gadgets by trading in your old devices. Receive discounts and credits toward new purchases.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-truck"></i> Fast Delivery</h5>
+          <p>
+            Enjoy reliable shipping with express delivery options available worldwide. Track your orders easily through your dashboard.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

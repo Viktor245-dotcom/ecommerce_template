@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Gallery</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Gallery Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Gallery & Showcase</h2>
+    <p class="mb-4">Explore our collection of product images, lifestyle shots, and promotional highlights.</p>
+
+    <div class="row g-4">
+      <!-- Product Image -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/product1.jpg" class="card-img-top" alt="Smartphone X">
+          <div class="card-body">
+            <h5 class="card-title">Smartphone X</h5>
+            <p class="card-text">Our flagship smartphone in action.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lifestyle Image -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/lifestyle1.jpg" class="card-img-top" alt="Wireless Earbuds Lifestyle">
+          <div class="card-body">
+            <h5 class="card-title">Wireless Earbuds Pro</h5>
+            <p class="card-text">Experience music anywhere, anytime.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promotional Banner -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/promo1.jpg" class="card-img-top" alt="Promo Banner">
+          <div class="card-body">
+            <h5 class="card-title">Special Offer</h5>
+            <p class="card-text">Exclusive discounts on new arrivals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- More Showcase -->
+    <div class="row g-4 mt-4">
+      <div class="col-md-6">
+        <div class="card">
+          <img src="images/showcase1.jpg" class="card-img-top" alt="Smartwatch Showcase">
+          <div class="card-body">
+            <h5 class="card-title">Smartwatch Z</h5>
+            <p class="card-text">Stay connected and track your fitness.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <img src="images/showcase2.jpg" class="card-img-top" alt="Gaming Headset Showcase">
+          <div class="card-body">
+            <h5 class="card-title">Gaming Headset GX</h5>
+            <p class="card-text">Immersive sound for ultimate gaming.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

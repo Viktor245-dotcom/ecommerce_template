@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - Support Center</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- Support Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">Help Center</h2>
+    <p class="mb-4">Welcome to the Nexus Gadgets Support Center. Find answers to common questions, troubleshoot issues, or reach out to our team.</p>
+
+    <div class="row g-4">
+      <!-- FAQs -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-question-circle"></i> FAQs</h5>
+          <p>Browse our <a href="faq.html">Frequently Asked Questions</a> to find quick answers about orders, shipping, and returns.</p>
+        </div>
+      </div>
+
+      <!-- Troubleshooting -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-tools"></i> Troubleshooting</h5>
+          <p>Having issues with your gadget? Visit our troubleshooting guides for step-by-step solutions.</p>
+          <ul>
+            <li><a href="#">Smartphone Setup Guide</a></li>
+            <li><a href="#">Earbuds Connectivity Fix</a></li>
+            <li><a href="#">Smartwatch Sync Help</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Support -->
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-headset"></i> Contact Support</h5>
+          <p>Need personalized help? Reach out to our support team.</p>
+          <a href="contact.html" class="btn btn-primary btn-sm"><i class="bi bi-envelope"></i> Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Resources -->
+    <div class="row g-4 mt-4">
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-shield-check"></i> Policies</h5>
+          <p>Review our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms & Conditions</a> for more details on your rights and responsibilities.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-info-circle"></i> About Us</h5>
+          <p>Learn more about our mission and values on the <a href="about.html">About Us</a> page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

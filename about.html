@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Gadgets - About Us</title>
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Header Include -->
+  <div id="header"></div>
+  <script>
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header").innerHTML = data);
+  </script>
+
+  <!-- Search Bar Include -->
+  <div id="searchbar"></div>
+  <script>
+    fetch("searchbar.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("searchbar").innerHTML = data);
+  </script>
+
+  <!-- About Us Section -->
+  <section class="container py-5">
+    <h2 class="fw-bold mb-4">About Nexus Gadgets</h2>
+
+    <div class="row g-4">
+      <!-- Brand Story -->
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-lightbulb"></i> Our Story</h5>
+          <p>
+            Nexus Gadgets was founded with a vision to bring cutting-edge technology closer to everyday people. 
+            From humble beginnings, we’ve grown into a trusted hub for innovative gadgets, offering quality, 
+            affordability, and reliability.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mission -->
+      <div class="col-md-6">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-flag"></i> Our Mission</h5>
+          <p>
+            Our mission is simple: to empower lives through technology. We aim to provide gadgets that enhance 
+            productivity, entertainment, and connectivity, ensuring our customers always stay ahead in the digital age.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Values -->
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-shield-check"></i> Integrity</h5>
+          <p>We believe in honest business practices and delivering on our promises.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-people"></i> Customer First</h5>
+          <p>Our customers are at the heart of everything we do, guiding our innovation and service.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4">
+          <h5 class="fw-bold"><i class="bi bi-globe"></i> Innovation</h5>
+          <p>We constantly explore new technologies to bring the best gadgets to your fingertips.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Include -->
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer").innerHTML = data);
+  </script>
+
+  <!-- Scripts -->
+  <script src="theme.js" defer></script>
+  <script src="search.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
